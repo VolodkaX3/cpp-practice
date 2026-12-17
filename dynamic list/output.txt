@@ -1,0 +1,7 @@
+=== EXAMPLE 1 ===
+Head <=> 10 <=> 20 <=> 30 <=> 40 <=> NULL
+Size: 4
+
+=== Example 2 ===
+Forward: 
+Head <=> 10 <=> 20 <=> 30 <=> 40 <=> 50 <=> NULL
