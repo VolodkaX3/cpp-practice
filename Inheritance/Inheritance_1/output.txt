@@ -1,0 +1,4 @@
+Example of simple inheritance
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Name: Vasiliy Pupchenko, age: 21
+Name: Olena Petrenko, age: 23, group: P123
